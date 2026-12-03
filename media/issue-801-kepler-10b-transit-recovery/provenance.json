@@ -61,6 +61,14 @@
       "sha256": "05ca4a6d0d4e82916f70c45ed3956f9a8c6372a042a338a5c88287fb3ba42491",
       "sizeBytes": 198659
     },
+    "kepler10b-light-curve.png": {
+      "sha256": "8053d8d2da08dc53f873691ade0543262dc73d8a395d9231c4441133ce5c00a3",
+      "sizeBytes": 394784
+    },
+    "kepler10b-phase-fold.png": {
+      "sha256": "317cb675f9bb56e30d292eedcec0e06d625f91f50344023e4e46baa4f46ae9b0",
+      "sizeBytes": 296603
+    },
     "kepler10b-result.png": {
       "sha256": "0ee6ec2b1717df626693462bb232c0e7b5eac4c1846716b3e837b87903943d81",
       "sizeBytes": 195531
