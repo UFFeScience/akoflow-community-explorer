@@ -47,6 +47,16 @@ parallel does not by itself qualify a workflow as scientifically parallel.
 - `blocked`: the next action requires external data, permission, credentials, or
   another state change; the issue must say exactly what is missing.
 
+## Current implementation
+
+| Issue | Workflow | Hub version | Latest run | State |
+| --- | --- | --- | --- | --- |
+| [#780 Gaussian filtering across tile seams](https://github.com/UFFeScience/akoflow-community-explorer/issues/780) | [tiled-gaussian-seams](https://github.com/UFFeScience/akoflow-examples/tree/main/computer-vision/tiled-gaussian-seams) | [v1](https://hub.akoflow.com/o/akoflow/community-explorer-issue-780-tiled-gaussian-seams?version=1) | `community-tiled-gaussian-hub-clean-metrics-2`, 513/513 activities completed | Contribution submitted; awaiting Hub review |
+
+The latest run's per-activity summaries and CPU/memory samples are linked from
+the example README. The Hub contribution status and exporter coverage are
+recorded in [the 2026-12-07 report](reports/2026-12-07.md).
+
 An issue is closed only after it has the `published` label and a final comment with
 the public URL, run ID, workflow version, image digest, validation result, measured
 parallel overlap, and artifact checksums. Failed or incomplete candidates remain
