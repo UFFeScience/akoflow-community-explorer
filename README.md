@@ -53,8 +53,9 @@ parallel does not by itself qualify a workflow as scientifically parallel.
 | --- | --- | --- | --- | --- |
 | [#780 Gaussian filtering across tile seams](https://github.com/UFFeScience/akoflow-community-explorer/issues/780) | [tiled-gaussian-seams](https://github.com/UFFeScience/akoflow-examples/tree/main/computer-vision/tiled-gaussian-seams) | [v1](https://hub.akoflow.com/o/akoflow/community-explorer-issue-780-tiled-gaussian-seams?version=1) | `community-tiled-gaussian-hub-clean-metrics-2`, 513/513 activities completed | Contribution submitted; awaiting Hub review |
 | [#62 Frogwatch occupancy](https://github.com/UFFeScience/akoflow-community-explorer/issues/62) | [frogwatch-occupancy-2002](https://github.com/UFFeScience/akoflow-examples/tree/main/ecology/frogwatch-occupancy-2002) | [v1](https://hub.akoflow.com/o/akoflow/community-explorer-issue-62-frogwatch-occupancy?version=1) | `community-frogwatch-occupancy-one-slot-v3`, 3/3 activities completed | Published; clean import and historical weight comparison pending |
+| [#75 TSPLIB exact-tour audit](https://github.com/UFFeScience/akoflow-community-explorer/issues/75) | [tsplib-exact-tour](https://github.com/UFFeScience/akoflow-examples/tree/main/combinatorial-optimization/tsplib-exact-tour) | [v1](https://hub.akoflow.com/o/akoflow/community-explorer-issue-75-tsplib-exact-tour?version=1) | `community-tsplib-one-slot-v2`, 5/5 activities completed | Published; clean import pending |
 
-The latest run's per-activity summaries and CPU/memory samples are linked from
+The latest runs' per-activity summaries and CPU/memory samples are linked from
 the example README. The Hub contribution status and exporter coverage are
 recorded in [the 2026-12-07 report](reports/2026-12-07.md).
 
