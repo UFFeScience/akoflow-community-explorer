@@ -52,6 +52,7 @@ parallel does not by itself qualify a workflow as scientifically parallel.
 | Issue | Workflow | Hub version | Latest run | State |
 | --- | --- | --- | --- | --- |
 | [#780 Gaussian filtering across tile seams](https://github.com/UFFeScience/akoflow-community-explorer/issues/780) | [tiled-gaussian-seams](https://github.com/UFFeScience/akoflow-examples/tree/main/computer-vision/tiled-gaussian-seams) | [v1](https://hub.akoflow.com/o/akoflow/community-explorer-issue-780-tiled-gaussian-seams?version=1) | `community-tiled-gaussian-hub-clean-metrics-2`, 513/513 activities completed | Contribution submitted; awaiting Hub review |
+| [#62 Frogwatch occupancy](https://github.com/UFFeScience/akoflow-community-explorer/issues/62) | [frogwatch-occupancy-2002](https://github.com/UFFeScience/akoflow-examples/tree/main/ecology/frogwatch-occupancy-2002) | [v1](https://hub.akoflow.com/o/akoflow/community-explorer-issue-62-frogwatch-occupancy?version=1) | `community-frogwatch-occupancy-one-slot-v3`, 3/3 activities completed | Published; clean import and historical weight comparison pending |
 
 The latest run's per-activity summaries and CPU/memory samples are linked from
 the example README. The Hub contribution status and exporter coverage are
