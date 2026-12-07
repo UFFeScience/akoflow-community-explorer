@@ -1,0 +1,238 @@
+{
+  "publicationUri": "akoflow://hub/publications/7cd7926d-6206-44bc-b625-3b17bf1f2c58/versions/1",
+  "import": {
+    "mode": "anonymous",
+    "daemonImage": "akoflow/daemon:v1.0.45",
+    "hubConnected": false,
+    "workflowId": "tsplib-clean-import",
+    "workflowVersionId": "tsplib-clean-import-v1",
+    "activityCount": 5,
+    "importedAt": "2026-12-07T17:44:05Z"
+  },
+  "run": {
+    "id": "tsplib-clean-one-slot-run",
+    "schedulePlanId": "tsplib-clean-one-slot",
+    "mode": "real",
+    "seed": 0,
+    "status": "completed",
+    "makespanSeconds": 47.836101055145264,
+    "cost": 0,
+    "activityCount": 5,
+    "completedActivityCount": 5,
+    "breakdown": {
+      "computeSeconds": 21.50446081161499,
+      "transferSeconds": 2.1657252311706543,
+      "queueSeconds": 0,
+      "interferenceSeconds": 0,
+      "overheadSeconds": 0
+    },
+    "transferredBytes": 496452,
+    "kind": "workflow",
+    "title": "tsplib-clean-one-slot-run",
+    "workflowId": "tsplib-clean-import",
+    "workflowVersionId": "tsplib-clean-import-v1",
+    "workflowName": "tsplib-clean-import",
+    "environmentNames": [
+      "Clean local"
+    ],
+    "startedAt": "2026-12-07T17:47:03Z",
+    "finishedAt": "2026-12-07T17:47:58Z"
+  },
+  "activityStatuses": {
+    "tsplib-clean-import-acquire-and-prepare": "completed",
+    "tsplib-clean-import-solve-att48": "completed",
+    "tsplib-clean-import-solve-berlin52": "completed",
+    "tsplib-clean-import-solve-gr48": "completed",
+    "tsplib-clean-import-aggregate-results": "completed"
+  },
+  "activityTimings": {
+    "tsplib-clean-import-acquire-and-prepare": {
+      "startedAt": 1796665627.3328745,
+      "finishedAt": 1796665631.9247046,
+      "runtimeSeconds": 4.591830015182495
+    },
+    "tsplib-clean-import-solve-att48": {
+      "startedAt": 1796665638.1608062,
+      "finishedAt": 1796665642.281122,
+      "runtimeSeconds": 4.120315790176392
+    },
+    "tsplib-clean-import-solve-berlin52": {
+      "startedAt": 1796665648.0012507,
+      "finishedAt": 1796665650.6324298,
+      "runtimeSeconds": 2.631179094314575
+    },
+    "tsplib-clean-import-solve-gr48": {
+      "startedAt": 1796665657.6864438,
+      "finishedAt": 1796665663.2676463,
+      "runtimeSeconds": 5.581202507019043
+    },
+    "tsplib-clean-import-aggregate-results": {
+      "startedAt": 1796665670.5890422,
+      "finishedAt": 1796665675.1689756,
+      "runtimeSeconds": 4.579933404922485
+    }
+  },
+  "activityMetrics": [
+    {
+      "runId": "tsplib-clean-one-slot-run",
+      "activityId": "tsplib-clean-import-acquire-and-prepare",
+      "attempt": 1,
+      "samples": 1,
+      "firstObservedAt": 1796665628.2262516,
+      "lastObservedAt": 1796665628.2262516,
+      "cpuSeconds": 0,
+      "averageCpuCores": 0,
+      "peakMemoryBytes": 13631488,
+      "readBytes": 0,
+      "writeBytes": 0,
+      "source": "docker-stats-estimated-cpu",
+      "scope": "container"
+    },
+    {
+      "runId": "tsplib-clean-one-slot-run",
+      "activityId": "tsplib-clean-import-aggregate-results",
+      "attempt": 1,
+      "samples": 1,
+      "firstObservedAt": 1796665671.5057597,
+      "lastObservedAt": 1796665671.5057597,
+      "cpuSeconds": 0,
+      "averageCpuCores": 0,
+      "peakMemoryBytes": 33575403,
+      "readBytes": 0,
+      "writeBytes": 0,
+      "source": "docker-stats-estimated-cpu",
+      "scope": "container"
+    },
+    {
+      "runId": "tsplib-clean-one-slot-run",
+      "activityId": "tsplib-clean-import-solve-att48",
+      "attempt": 1,
+      "samples": 1,
+      "firstObservedAt": 1796665639.295978,
+      "lastObservedAt": 1796665639.295978,
+      "cpuSeconds": 0,
+      "averageCpuCores": 0,
+      "peakMemoryBytes": 39332085,
+      "readBytes": 0,
+      "writeBytes": 0,
+      "source": "docker-stats-estimated-cpu",
+      "scope": "container"
+    },
+    {
+      "runId": "tsplib-clean-one-slot-run",
+      "activityId": "tsplib-clean-import-solve-berlin52",
+      "attempt": 1,
+      "samples": 1,
+      "firstObservedAt": 1796665649.250851,
+      "lastObservedAt": 1796665649.250851,
+      "cpuSeconds": 0,
+      "averageCpuCores": 0,
+      "peakMemoryBytes": 46305116,
+      "readBytes": 0,
+      "writeBytes": 0,
+      "source": "docker-stats-estimated-cpu",
+      "scope": "container"
+    },
+    {
+      "runId": "tsplib-clean-one-slot-run",
+      "activityId": "tsplib-clean-import-solve-gr48",
+      "attempt": 1,
+      "samples": 1,
+      "firstObservedAt": 1796665658.59712,
+      "lastObservedAt": 1796665658.59712,
+      "cpuSeconds": 0,
+      "averageCpuCores": 0,
+      "peakMemoryBytes": 43819991,
+      "readBytes": 0,
+      "writeBytes": 0,
+      "source": "docker-stats-estimated-cpu",
+      "scope": "container"
+    }
+  ],
+  "registeredOutputObjects": [
+    {
+      "path": "prepared-instances.json",
+      "sizeBytes": 122770,
+      "checksum": "sha256:d14d46b9f7e4d63f150ee3aaef436d1807b57e9da5b138c26ab4a7d831ad2f9b"
+    },
+    {
+      "path": "summary.json",
+      "sizeBytes": 7153,
+      "checksum": "sha256:a8e15d5b872952f796132efd6d85ce13a5cc1124ed83128d4cc0ef5b8dd9896b"
+    },
+    {
+      "path": "tour-results.csv",
+      "sizeBytes": 420,
+      "checksum": "sha256:c4a1335755059e174e6e75e86d42012977cbc100fa488ac5ec35e3a8ce39d490"
+    },
+    {
+      "path": "tsplib-optima.png",
+      "sizeBytes": 38020,
+      "checksum": "sha256:ccd9ce2b728d6209629355bbb60a9aada009e6d2955edf0949895d6d81600e44"
+    },
+    {
+      "path": "att48-solution.json",
+      "sizeBytes": 1766,
+      "checksum": "sha256:35a8ebc1093fedc0ef5ee85c7bacc4ef127b1e721e77ea2bff317163ed6c84f7"
+    },
+    {
+      "path": "berlin52-solution.json",
+      "sizeBytes": 1840,
+      "checksum": "sha256:04bf6ecddf9ac27114ffc15ef1f1970fb90b60deeaa860da3b1752f8d227ad9a"
+    },
+    {
+      "path": "gr48-solution.json",
+      "sizeBytes": 1766,
+      "checksum": "sha256:5b560ec1c85af704b618514872cbb223ae1f3427da4e7de7c9f070eaefb78709"
+    }
+  ],
+  "expectedScientificResults": [
+    {
+      "instance": "att48",
+      "dimension": 48,
+      "objective": 10628,
+      "publishedOptimum": 10628,
+      "dualBound": 10628.0,
+      "absoluteOptimalityGap": 0.0,
+      "routeChecks": {
+        "allNodesOnce": true,
+        "objectiveMatchesSolver": true,
+        "recomputedObjective": 10628,
+        "returnEdgeIncluded": true,
+        "singleHamiltonianCycle": true
+      }
+    },
+    {
+      "instance": "berlin52",
+      "dimension": 52,
+      "objective": 7542,
+      "publishedOptimum": 7542,
+      "dualBound": 7542.0,
+      "absoluteOptimalityGap": 0.0,
+      "routeChecks": {
+        "allNodesOnce": true,
+        "objectiveMatchesSolver": true,
+        "recomputedObjective": 7542,
+        "returnEdgeIncluded": true,
+        "singleHamiltonianCycle": true
+      }
+    },
+    {
+      "instance": "gr48",
+      "dimension": 48,
+      "objective": 5046,
+      "publishedOptimum": 5046,
+      "dualBound": 5046.0,
+      "absoluteOptimalityGap": 0.0,
+      "routeChecks": {
+        "allNodesOnce": true,
+        "objectiveMatchesSolver": true,
+        "recomputedObjective": 5046,
+        "returnEdgeIncluded": true,
+        "singleHamiltonianCycle": true
+      }
+    }
+  ],
+  "referenceValidationPassed": true,
+  "notes": "Anonymous clean import/replay completed 5/5 activities. The Hub YAML includes Docker memory limits of 256 MiB for acquire and aggregate and 512 MiB per solver; the complete TSPLIB replay passed. CPU values are zero in one-sample Docker-stat groups and are not interpreted as a measured CPU peak."
+}
