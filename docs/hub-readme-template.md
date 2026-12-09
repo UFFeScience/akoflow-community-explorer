@@ -9,3 +9,11 @@ Use the [Montage 050 showcase](https://hub.akoflow.com/o/akoflow/scientific-work
 5. **Inputs and outputs.** Identify the data selection, executable version or digest, and what each final artifact represents.
 6. **Measured results.** Record the actual run ID, completed activities, runtime, observed parallelism, available metrics, and scope limitations. Label configuration or historical results separately.
 7. **Images and walkthrough.** Embed actual result images or GIFs inside the Hub README, with captions explaining each. Include several distinct views where the run produces useful ones, such as a final image, a diagnostic map and an execution timeline. Use public URLs and verify they render on the publication without signing in. Identify illustrative figures that are separate from the measured run.
+
+## Authors, references, and licenses
+
+Use this section heading in the Hub README. For each relevant paper, use a complete citation when the information is available: author list or first author and “et al.”, article title, journal or proceedings, volume and year, pages or article number, and a clickable DOI or public source URL. Identify what the paper contributed to this workflow.
+
+Credit the original workflow, software, datasets and model outputs separately when they have different authors or owners. Name the applicable licenses and link to the original terms. Preserve any required upstream license text, attribution and disclaimers with the prepared inputs and derived artifacts as the terms specify. Do not assume one license covers the source code, observations and model outputs.
+
+Example: Rasp et al., “WeatherBench 2: A Benchmark for the Next Generation of Data-Driven Global Weather Models,” *Journal of Advances in Modeling Earth Systems* 16 (2024), e2023MS004019. [DOI: 10.1029/2023MS004019](https://doi.org/10.1029/2023MS004019). Credit GraphCast forecasts separately to Lam et al. (2023) and retain the relevant Google, ECMWF and Copernicus notices for the inputs and derived products as required by their terms.
