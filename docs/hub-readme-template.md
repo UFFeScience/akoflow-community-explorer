@@ -21,3 +21,5 @@ Example: Rasp et al., “WeatherBench 2: A Benchmark for the Next Generation of 
 ## Publishing cadence
 
 One successful run with real or explicitly labeled synthetic inputs is enough to publish the implemented workflow. Include the available activity metrics, resource series, and outputs, then record the delivered scope and move to the next issue. When readers need to recognize the input data, show a representative image before the results. Prefer an animated GIF when time or movement is part of the result.
+
+Choose the activity count based on real workflow stages and independent units of work. Prefer smaller examples early in the queue. Workflows with 10–30 activities are welcome, and 100–200 are reasonable when the data or method naturally calls for that many tasks. Keep host concurrency within the available CPU and memory, independently of the total activity count.
